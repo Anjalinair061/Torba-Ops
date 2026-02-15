@@ -1,0 +1,28 @@
+{
+    "name": "operations-automation",
+    "version": "1.0.0",
+    "description": "Playwright POM framework for Odoo Operations (Manufacturing, HR, Finance)",
+    "main": "index.js",
+    "scripts": {
+        "test": "npx playwright test",
+        "test:ui": "npx playwright test --ui",
+        "report": "npx playwright show-report"
+    },
+    "keywords": [
+        "playwright",
+        "odoo",
+        "automation",
+        "pom",
+        "excel"
+    ],
+    "author": "Anjali Nair",
+    "license": "ISC",
+    "devDependencies": {
+        "@playwright/test": "^1.49.0",
+        "@types/node": "^20.19.30",
+        "dotenv": "^16.6.1"
+    },
+    "dependencies": {
+        "xlsx": "^0.18.5"
+    }
+}

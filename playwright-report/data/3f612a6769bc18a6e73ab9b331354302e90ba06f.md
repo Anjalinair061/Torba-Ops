@@ -1,0 +1,1107 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - generic [ref=e3]: "Database neutralized for testing: no emails sent, etc."
+  - banner [ref=e4]:
+    - navigation [ref=e5]:
+      - link "Home menu" [ref=e6] [cursor=pointer]:
+        - /url: "#"
+        - img
+        - img "Inventory" [ref=e7]
+        - generic [ref=e8]: Inventory
+      - menu [ref=e9]:
+        - menuitem "Overview" [ref=e10] [cursor=pointer]
+        - button "Operations" [ref=e12] [cursor=pointer]:
+          - generic [ref=e13]: Operations
+        - button "Products" [ref=e15] [cursor=pointer]:
+          - generic [ref=e16]: Products
+        - menuitem "Product Ingredient Import" [ref=e17] [cursor=pointer]
+        - button "Reporting" [ref=e19] [cursor=pointer]:
+          - generic [ref=e20]: Reporting
+        - button "Configuration" [ref=e22] [cursor=pointer]:
+          - generic [ref=e23]: Configuration
+      - menu [ref=e24]:
+        - button "Messages 2" [ref=e26] [cursor=pointer]:
+          - img "Messages" [ref=e27]: 
+          - generic [ref=e28]: "2"
+        - button "Activities 34" [ref=e30] [cursor=pointer]:
+          - img "Activities" [ref=e31]: 
+          - generic [ref=e32]: "34"
+        - button "Toggle Studio" [ref=e34] [cursor=pointer]:
+          - img [ref=e35]: 
+        - generic: 
+        - button "User" [ref=e37] [cursor=pointer]:
+          - img "User" [ref=e38]
+          - text: 
+  - generic [ref=e40]:
+    - generic [ref=e42]:
+      - generic [ref=e43]:
+        - button "New" [ref=e46] [cursor=pointer]
+        - generic [ref=e47]:
+          - generic [ref=e49]: Products
+          - button "" [ref=e53] [cursor=pointer]:
+            - generic [ref=e54]: 
+      - search [ref=e56]:
+        - search [ref=e57]:
+          - img "Search..." [ref=e58]: 
+          - generic [ref=e59]:
+            - listitem "search" [ref=e60]:
+              - button " " [ref=e62] [cursor=pointer]:
+                - generic [ref=e63]: 
+                - generic [ref=e65]: 
+              - generic [ref=e66]:
+                - generic [ref=e67]: Products
+                - button "Remove" [ref=e68] [cursor=pointer]: 
+            - searchbox "Search..." [active] [ref=e69]
+        - button [ref=e71] [cursor=pointer]:
+          - generic [ref=e72]: 
+      - generic [ref=e73]:
+        - search [ref=e74]:
+          - navigation "Pager" [ref=e75]:
+            - generic [ref=e76]:
+              - generic [ref=e77]: 1-80
+              - text: / 3146
+            - generic [ref=e78]:
+              - button "Previous" [ref=e79] [cursor=pointer]:
+                - generic [ref=e80]: 
+              - button "Next" [ref=e81] [cursor=pointer]:
+                - generic [ref=e82]: 
+        - text: 
+        - navigation [ref=e83]:
+          - button "" [ref=e84] [cursor=pointer]:
+            - generic [ref=e85]: 
+          - button "" [ref=e86] [cursor=pointer]:
+            - generic [ref=e87]: 
+    - generic [ref=e89]:
+      - article [ref=e90]:
+        - generic [ref=e91] [cursor=pointer]:
+          - img "Product" [ref=e93]
+          - generic [ref=e94]:
+            - generic [ref=e95]:
+              - strong [ref=e97]: CollagenUP
+              - radiogroup "Priority" [ref=e99]:
+                - radio "Favorite" [ref=e100]: 
+            - text: "[All18507]"
+            - generic [ref=e101]:
+              - text: "Price:"
+              - generic [ref=e103]: 1.000 QR
+            - generic [ref=e104]: "On hand: -1.000 Pcs"
+      - article [ref=e105]:
+        - generic [ref=e106] [cursor=pointer]:
+          - img "Product" [ref=e108]
+          - generic [ref=e109]:
+            - generic [ref=e110]:
+              - strong [ref=e112]: 13.5/5.5 cm Bowl
+              - radiogroup "Priority" [ref=e114]:
+                - radio "Favorite" [ref=e115]: 
+            - text: "[Pla17518]"
+            - generic [ref=e116]:
+              - text: "Price:"
+              - generic [ref=e118]: 2.000 QR
+            - generic [ref=e119]: "On hand: 19.000 Pcs"
+      - article [ref=e120]:
+        - generic [ref=e121] [cursor=pointer]:
+          - img "Product" [ref=e123]
+          - generic [ref=e124]:
+            - generic [ref=e125]:
+              - strong [ref=e127]: 17/8 cm Bowl
+              - radiogroup "Priority" [ref=e129]:
+                - radio "Favorite" [ref=e130]: 
+            - text: "[Pla17508]"
+            - generic [ref=e131]:
+              - text: "Price:"
+              - generic [ref=e133]: 5.000 QR
+            - generic [ref=e134]: "On hand: 13.000 Pcs"
+      - article [ref=e135]:
+        - generic [ref=e136] [cursor=pointer]:
+          - img "Product" [ref=e138]
+          - generic [ref=e139]:
+            - generic [ref=e140]:
+              - strong [ref=e142]: 2 Camels Gift Box ,علبة هدية 2 جمال
+              - radiogroup "Priority" [ref=e144]:
+                - radio "Favorite" [ref=e145]: 
+            - text: "[TFM1435]"
+            - generic [ref=e146]:
+              - text: "Price:"
+              - generic [ref=e148]: 4.000 QR
+            - generic [ref=e149]: "On hand: 10.000 Pcs"
+      - article [ref=e150]:
+        - generic [ref=e151] [cursor=pointer]:
+          - img "Product" [ref=e153]
+          - generic [ref=e154]:
+            - generic [ref=e155]:
+              - strong [ref=e157]: 2 Comp. Rect. Sugarcane Bowl (SG900P) 120 ml
+              - radiogroup "Priority" [ref=e159]:
+                - radio "Favorite" [ref=e160]: 
+            - text: "[Pac11549]"
+            - generic [ref=e161]:
+              - text: "Price:"
+              - generic [ref=e163]: 5.000 QR
+            - generic [ref=e164]: "On hand: 250.000 Pcs"
+      - article [ref=e165]:
+        - generic [ref=e166] [cursor=pointer]:
+          - img "Product" [ref=e168]
+          - generic [ref=e169]:
+            - generic [ref=e170]:
+              - strong [ref=e172]: 2/1 Meter Table
+              - radiogroup "Priority" [ref=e174]:
+                - radio "Favorite" [ref=e175]: 
+            - text: "[All17336]"
+            - generic [ref=e176]:
+              - text: "Price:"
+              - generic [ref=e178]: 6.000 QR
+            - generic [ref=e179]: "On hand: 2.000 Pcs"
+      - article [ref=e180]:
+        - generic [ref=e181] [cursor=pointer]:
+          - img "Product" [ref=e183]
+          - generic [ref=e184]:
+            - generic [ref=e185]:
+              - strong [ref=e187]: 20/2 cm Plate
+              - radiogroup "Priority" [ref=e189]:
+                - radio "Favorite" [ref=e190]: 
+            - text: "[Pla17504]"
+            - generic [ref=e191]:
+              - text: "Price:"
+              - generic [ref=e193]: 7.000 QR
+            - generic [ref=e194]: "On hand: 9.000 Pcs"
+      - article [ref=e195]:
+        - generic [ref=e196] [cursor=pointer]:
+          - img "Product" [ref=e198]
+          - generic [ref=e199]:
+            - generic [ref=e200]:
+              - strong [ref=e202]: 20/4 cm Plate
+              - radiogroup "Priority" [ref=e204]:
+                - radio "Favorite" [ref=e205]: 
+            - text: "[Pac17502]"
+            - generic [ref=e206]:
+              - text: "Price:"
+              - generic [ref=e208]: 8.000 QR
+            - generic [ref=e209]: "On hand: 19.000 Pcs"
+      - article [ref=e210]:
+        - generic [ref=e211] [cursor=pointer]:
+          - img "Product" [ref=e213]
+          - generic [ref=e214]:
+            - generic [ref=e215]:
+              - strong [ref=e217]: 24 Mantra Organic Groundnut Oil - 910 ml
+              - radiogroup "Priority" [ref=e219]:
+                - radio "Favorite" [ref=e220]: 
+            - text: "[All11451]"
+            - generic [ref=e221]:
+              - text: "Price:"
+              - generic [ref=e223]: 9.000 QR
+            - generic [ref=e224]: "On hand: 2.000 Pcs"
+      - article [ref=e225]:
+        - generic [ref=e226] [cursor=pointer]:
+          - img "Product" [ref=e228]
+          - generic [ref=e229]:
+            - generic [ref=e230]:
+              - strong [ref=e232]: 24/1.5 cm Plate
+              - radiogroup "Priority" [ref=e234]:
+                - radio "Favorite" [ref=e235]: 
+            - text: "[Pla17516]"
+            - generic [ref=e236]:
+              - text: "Price:"
+              - generic [ref=e238]: 0.000 QR
+            - generic [ref=e239]: "On hand: 18.000 Pcs"
+      - article [ref=e240]:
+        - generic [ref=e241] [cursor=pointer]:
+          - img "Product" [ref=e243]
+          - generic [ref=e244]:
+            - generic [ref=e245]:
+              - strong [ref=e247]: 24/4 cm Plate
+              - radiogroup "Priority" [ref=e249]:
+                - radio "Favorite" [ref=e250]: 
+            - text: "[Pla17522]"
+            - generic [ref=e251]:
+              - text: "Price:"
+              - generic [ref=e253]: 0.000 QR
+            - generic [ref=e254]: "On hand: 11.000 Pcs"
+      - article [ref=e255]:
+        - generic [ref=e256] [cursor=pointer]:
+          - img "Product" [ref=e258]
+          - generic [ref=e259]:
+            - generic [ref=e260]:
+              - strong [ref=e262]: 3 Cheese Pasta with Chicken
+              - radiogroup "Priority" [ref=e264]:
+                - radio "Favorite" [ref=e265]: 
+            - text: "[All15997]"
+            - generic [ref=e266]:
+              - text: "Price:"
+              - generic [ref=e268]: 10.000 QR
+      - article [ref=e269]:
+        - generic [ref=e270] [cursor=pointer]:
+          - img "Product" [ref=e272]
+          - generic [ref=e273]:
+            - generic [ref=e274]:
+              - strong [ref=e276]: 3 Grid Wooden Box ,صندوق خشبي مع 3 شبكات
+              - radiogroup "Priority" [ref=e278]:
+                - radio "Favorite" [ref=e279]: 
+            - text: "[TNPACC006]"
+            - generic [ref=e280]:
+              - text: "Price:"
+              - generic [ref=e282]: 24.000 QR
+            - generic [ref=e283]: "On hand: 0.000 Pcs"
+      - article [ref=e284]:
+        - generic [ref=e285] [cursor=pointer]:
+          - img "Product" [ref=e287]
+          - generic [ref=e288]:
+            - generic [ref=e289]:
+              - strong [ref=e291]: 3 Piece Stickers ,ملصقات
+              - radiogroup "Priority" [ref=e293]:
+                - radio "Favorite" [ref=e294]: 
+            - text: "[Sti08277]"
+            - generic [ref=e295]:
+              - text: "Price:"
+              - generic [ref=e297]: 20.000 QR
+            - generic [ref=e298]: "On hand: 0.000 Pcs"
+      - article [ref=e299]:
+        - generic [ref=e300] [cursor=pointer]:
+          - img "Product" [ref=e302]
+          - generic [ref=e303]:
+            - generic [ref=e304]:
+              - strong [ref=e306]: 3.5 Meter Table
+              - radiogroup "Priority" [ref=e308]:
+                - radio "Favorite" [ref=e309]: 
+            - text: "[War17299]"
+            - generic [ref=e310]:
+              - text: "Price:"
+              - generic [ref=e312]: 1.000 QR
+            - generic [ref=e313]: "On hand: 2.000 Pcs"
+      - article [ref=e314]:
+        - generic [ref=e315] [cursor=pointer]:
+          - img "Product" [ref=e317]
+          - generic [ref=e318]:
+            - generic [ref=e319]:
+              - strong [ref=e321]: 30/10 cm Plate
+              - radiogroup "Priority" [ref=e323]:
+                - radio "Favorite" [ref=e324]: 
+            - text: "[Pla17514]"
+            - generic [ref=e325]:
+              - text: "Price:"
+              - generic [ref=e327]: 0.000 QR
+            - generic [ref=e328]: "On hand: 4.000 Pcs"
+      - article [ref=e329]:
+        - generic [ref=e330] [cursor=pointer]:
+          - img "Product" [ref=e332]
+          - generic [ref=e333]:
+            - generic [ref=e334]:
+              - strong [ref=e336]: 32OZ Round Sugarcane Bowl (SG032P) 950 ml
+              - radiogroup "Priority" [ref=e338]:
+                - radio "Favorite" [ref=e339]: 
+            - text: "[Pac11542]"
+            - generic [ref=e340]:
+              - text: "Price:"
+              - generic [ref=e342]: 0.833 QR
+            - generic [ref=e343]: "On hand: 50.000 Pcs"
+      - article [ref=e344]:
+        - generic [ref=e345] [cursor=pointer]:
+          - img "Product" [ref=e347]
+          - generic [ref=e348]:
+            - generic [ref=e349]:
+              - strong [ref=e351]: 4 Camels Gift Box ,علبة هدية 4 جمال
+              - radiogroup "Priority" [ref=e353]:
+                - radio "Favorite" [ref=e354]: 
+            - text: "[TFM1436]"
+            - generic [ref=e355]:
+              - text: "Price:"
+              - generic [ref=e357]: 17.000 QR
+            - generic [ref=e358]: "On hand: 9.000 Pcs"
+      - article [ref=e359]:
+        - generic [ref=e360] [cursor=pointer]:
+          - img "Product" [ref=e362]
+          - generic [ref=e363]:
+            - generic [ref=e364]:
+              - strong [ref=e366]: 4.5 Meter Table
+              - radiogroup "Priority" [ref=e368]:
+                - radio "Favorite" [ref=e369]: 
+            - text: "[War17297]"
+            - generic [ref=e370]:
+              - text: "Price:"
+              - generic [ref=e372]: 1.000 QR
+            - generic [ref=e373]: "On hand: 2.000 Pcs"
+      - article [ref=e374]:
+        - generic [ref=e375] [cursor=pointer]:
+          - img "Product" [ref=e377]
+          - generic [ref=e378]:
+            - generic [ref=e379]:
+              - strong [ref=e381]: 9/6 cm Tea cup
+              - radiogroup "Priority" [ref=e383]:
+                - radio "Favorite" [ref=e384]: 
+            - text: "[Pla17526]"
+            - generic [ref=e385]:
+              - text: "Price:"
+              - generic [ref=e387]: 1.000 QR
+            - generic [ref=e388]: "On hand: 12.000 Pcs"
+      - article [ref=e389]:
+        - generic [ref=e390] [cursor=pointer]:
+          - img "Product" [ref=e392]
+          - generic [ref=e393]:
+            - generic [ref=e394]:
+              - strong [ref=e396]: AAA
+              - radiogroup "Priority" [ref=e398]:
+                - radio "Favorite" [ref=e399]: 
+            - text: "[All18088]"
+            - generic [ref=e400]:
+              - text: "Price:"
+              - generic [ref=e402]: 1.000 QR
+            - generic [ref=e403]: "On hand: 0.000 Pcs"
+      - article [ref=e404]:
+        - generic [ref=e405] [cursor=pointer]:
+          - img "Product" [ref=e407]
+          - generic [ref=e408]:
+            - generic [ref=e409]:
+              - strong [ref=e411]: ABCD 120 gm
+              - radiogroup "Priority" [ref=e413]:
+                - radio "Favorite" [ref=e414]: 
+            - strong [ref=e416]: 2 Variants
+            - generic [ref=e417]:
+              - text: "Price:"
+              - generic [ref=e419]: 10.000 QR
+            - generic [ref=e420]: "On hand: 0.000 Pcs"
+      - article [ref=e421]:
+        - generic [ref=e422] [cursor=pointer]:
+          - img "Product" [ref=e424]
+          - generic [ref=e425]:
+            - generic [ref=e426]:
+              - strong [ref=e428]: ACV Shot
+              - radiogroup "Priority" [ref=e430]:
+                - radio "Favorite" [ref=e431]: 
+            - text: "[All15657]"
+            - generic [ref=e432]:
+              - text: "Price:"
+              - generic [ref=e434]: 1.000 QR
+            - generic [ref=e435]: "On hand: 0.000 Pcs"
+      - article [ref=e436]:
+        - generic [ref=e437] [cursor=pointer]:
+          - img "Product" [ref=e439]
+          - generic [ref=e440]:
+            - generic [ref=e441]:
+              - strong [ref=e443]: AG Worcestershire Sauce - 295 ml
+              - radiogroup "Priority" [ref=e445]:
+                - radio "Favorite" [ref=e446]: 
+            - text: "[All11449]"
+            - generic [ref=e447]:
+              - text: "Price:"
+              - generic [ref=e449]: 1.000 QR
+            - generic [ref=e450]: "On hand: 1.000 Pcs"
+      - article [ref=e451]:
+        - generic [ref=e452] [cursor=pointer]:
+          - img "Product" [ref=e454]
+          - generic [ref=e455]:
+            - generic [ref=e456]:
+              - strong [ref=e458]: ASDF
+              - radiogroup "Priority" [ref=e460]:
+                - radio "Favorite" [ref=e461]: 
+            - text: "[All18199]"
+            - generic [ref=e462]:
+              - text: "Price:"
+              - generic [ref=e464]: 1.000 QR
+      - article [ref=e465]:
+        - generic [ref=e466] [cursor=pointer]:
+          - img "Product" [ref=e468]
+          - generic [ref=e469]:
+            - generic [ref=e470]:
+              - strong [ref=e472]: About Good Finds Market Board
+              - radiogroup "Priority" [ref=e474]:
+                - radio "Favorite" [ref=e475]: 
+            - text: "[War17170]"
+            - generic [ref=e476]:
+              - text: "Price:"
+              - generic [ref=e478]: 1.000 QR
+            - generic [ref=e479]: "On hand: 1.000 Pcs"
+      - article [ref=e480]:
+        - generic [ref=e481] [cursor=pointer]:
+          - img "Product" [ref=e483]
+          - generic [ref=e484]:
+            - generic [ref=e485]:
+              - strong [ref=e487]: Acacia Nilotica Plant ,أكاسيا نيلوتيكا
+              - radiogroup "Priority" [ref=e489]:
+                - radio "Favorite" [ref=e490]: 
+            - text: "[Out10074]"
+            - generic [ref=e491]:
+              - text: "Price:"
+              - generic [ref=e493]: 30.000 QR
+            - generic [ref=e494]: "On hand: 22.000 Pcs"
+      - article [ref=e495]:
+        - generic [ref=e496] [cursor=pointer]:
+          - img "Product" [ref=e498]
+          - generic [ref=e499]:
+            - generic [ref=e500]:
+              - strong [ref=e502]: Acacia Pods (from Mimosa Tree) 165g, بذور السمر
+              - radiogroup "Priority" [ref=e504]:
+                - radio "Favorite" [ref=e505]: 
+            - text: "[All16654]"
+            - generic [ref=e506]:
+              - text: "Price:"
+              - generic [ref=e508]: 121.000 QR
+            - generic [ref=e509]: "On hand: 0.000 Pcs"
+      - article [ref=e510]:
+        - generic [ref=e511] [cursor=pointer]:
+          - img "Product" [ref=e513]
+          - generic [ref=e514]:
+            - generic [ref=e515]:
+              - strong [ref=e517]: Activated Almond Butter ,زبدة اللوز المنشطة
+              - radiogroup "Priority" [ref=e519]:
+                - radio "Favorite" [ref=e520]: 
+            - strong [ref=e522]: 2 Variants
+            - generic [ref=e523]:
+              - text: "Price:"
+              - generic [ref=e525]: 50.000 QR
+            - generic [ref=e526]: "On hand: 1.000 Pcs"
+      - article [ref=e527]:
+        - generic [ref=e528] [cursor=pointer]:
+          - img "Product" [ref=e530]
+          - generic [ref=e531]:
+            - generic [ref=e532]:
+              - strong [ref=e534]: Activated Almonds
+              - radiogroup "Priority" [ref=e536]:
+                - radio "Favorite" [ref=e537]: 
+            - strong [ref=e539]: 2 Variants
+            - generic [ref=e540]:
+              - text: "Price:"
+              - generic [ref=e542]: 11.000 QR
+            - generic [ref=e543]: "On hand: -13.000 Pcs"
+      - article [ref=e544]:
+        - generic [ref=e545] [cursor=pointer]:
+          - img "Product" [ref=e547]
+          - generic [ref=e548]:
+            - generic [ref=e549]:
+              - strong [ref=e551]: Activated Brazil Nuts ,الجوز البرازيلي المنشط
+              - radiogroup "Priority" [ref=e553]:
+                - radio "Favorite" [ref=e554]: 
+            - strong [ref=e556]: 2 Variants
+            - generic [ref=e557]:
+              - text: "Price:"
+              - generic [ref=e559]: 95.000 QR
+            - generic [ref=e560]: "On hand: 6.000 Pcs"
+      - article [ref=e561]:
+        - generic [ref=e562] [cursor=pointer]:
+          - img "Product" [ref=e564]
+          - generic [ref=e565]:
+            - generic [ref=e566]:
+              - strong [ref=e568]: Activated Cashew Butter ,زبدة الكاجو المنشط
+              - radiogroup "Priority" [ref=e570]:
+                - radio "Favorite" [ref=e571]: 
+            - strong [ref=e573]: 2 Variants
+            - generic [ref=e574]:
+              - text: "Price:"
+              - generic [ref=e576]: 65.000 QR
+            - generic [ref=e577]: "On hand: -7.000 Pcs"
+      - article [ref=e578]:
+        - generic [ref=e579] [cursor=pointer]:
+          - img "Product" [ref=e581]
+          - generic [ref=e582]:
+            - generic [ref=e583]:
+              - strong [ref=e585]: Activated Cashew Nuts (for test),الكاجو المنشط
+              - radiogroup "Priority" [ref=e587]:
+                - radio "Favorite" [ref=e588]: 
+            - strong [ref=e590]: 2 Variants
+            - generic [ref=e591]:
+              - text: "Price:"
+              - generic [ref=e593]: 12.000 QR
+            - generic [ref=e594]: "On hand: -4.000 Kg"
+      - article [ref=e595]:
+        - generic [ref=e596] [cursor=pointer]:
+          - img "Product" [ref=e598]
+          - generic [ref=e599]:
+            - generic [ref=e600]:
+              - strong [ref=e602]: Activated Hazelnuts ,البندق المنشط
+              - radiogroup "Priority" [ref=e604]:
+                - radio "Favorite" [ref=e605]: 
+            - strong [ref=e607]: 2 Variants
+            - generic [ref=e608]:
+              - text: "Price:"
+              - generic [ref=e610]: 75.000 QR
+            - generic [ref=e611]: "On hand: -5.000 Pcs"
+      - article [ref=e612]:
+        - generic [ref=e613] [cursor=pointer]:
+          - img "Product" [ref=e615]
+          - generic [ref=e616]:
+            - generic [ref=e617]:
+              - strong [ref=e619]: Activated Pistachio ,الفستق المنشط
+              - radiogroup "Priority" [ref=e621]:
+                - radio "Favorite" [ref=e622]: 
+            - strong [ref=e624]: 2 Variants
+            - generic [ref=e625]:
+              - text: "Price:"
+              - generic [ref=e627]: 90.000 QR
+            - generic [ref=e628]: "On hand: -1.000 Kg"
+      - article [ref=e629]:
+        - generic [ref=e630] [cursor=pointer]:
+          - img "Product" [ref=e632]
+          - generic [ref=e633]:
+            - generic [ref=e634]:
+              - strong [ref=e636]: Activated Walnut ,الجوز المنشط
+              - radiogroup "Priority" [ref=e638]:
+                - radio "Favorite" [ref=e639]: 
+            - strong [ref=e641]: 2 Variants
+            - generic [ref=e642]:
+              - text: "Price:"
+              - generic [ref=e644]: 30.000 QR
+            - generic [ref=e645]: "On hand: -5.000 Pcs"
+      - article [ref=e646]:
+        - generic [ref=e647] [cursor=pointer]:
+          - img "Product" [ref=e649]
+          - generic [ref=e650]:
+            - generic [ref=e651]:
+              - strong [ref=e653]: Activated Walnut Butter ,زبدة الجوز المنشط
+              - radiogroup "Priority" [ref=e655]:
+                - radio "Favorite" [ref=e656]: 
+            - strong [ref=e658]: 2 Variants
+            - generic [ref=e659]:
+              - text: "Price:"
+              - generic [ref=e661]: 85.000 QR
+            - generic [ref=e662]: "On hand: 14.000 Pcs"
+      - article [ref=e663]:
+        - generic [ref=e664] [cursor=pointer]:
+          - img "Product" [ref=e666]
+          - generic [ref=e667]:
+            - generic [ref=e668]:
+              - strong [ref=e670]: Adaptogenic Tea Blend 60g, شاي لتكييف أعضاء الجسم
+              - radiogroup "Priority" [ref=e672]:
+                - radio "Favorite" [ref=e673]: 
+            - text: "[All16844]"
+            - generic [ref=e674]:
+              - text: "Price:"
+              - generic [ref=e676]: 82.000 QR
+            - generic [ref=e677]: "On hand: 0.000 Pcs"
+      - article [ref=e678]:
+        - generic [ref=e679] [cursor=pointer]:
+          - img "Product" [ref=e681]
+          - generic [ref=e682]:
+            - generic [ref=e683]:
+              - strong [ref=e685]: Add Life, أضف الحياة
+              - radiogroup "Priority" [ref=e687]:
+                - radio "Favorite" [ref=e688]: 
+            - text: "[All16705]"
+            - generic [ref=e689]:
+              - text: "Price:"
+              - generic [ref=e691]: 280.000 QR
+            - generic [ref=e692]: "On hand: 9.000 Pcs"
+      - article [ref=e693]:
+        - generic [ref=e694] [cursor=pointer]:
+          - img "Product" [ref=e696]
+          - generic [ref=e697]:
+            - generic [ref=e698]:
+              - strong [ref=e700]: Agave Plant, نبات الصبار
+              - radiogroup "Priority" [ref=e702]:
+                - radio "Favorite" [ref=e703]: 
+            - text: "[All17405]"
+            - generic [ref=e704]:
+              - text: "Price:"
+              - generic [ref=e706]: 30.000 QR
+            - generic [ref=e707]: "On hand: 0.000 Pcs"
+      - article [ref=e708]:
+        - generic [ref=e709] [cursor=pointer]:
+          - img "Product" [ref=e711]
+          - generic [ref=e712]:
+            - generic [ref=e713]:
+              - strong [ref=e715]: Agrofino chia seed
+              - radiogroup "Priority" [ref=e717]:
+                - radio "Favorite" [ref=e718]: 
+            - text: "[Sto16858]"
+            - generic [ref=e719]:
+              - text: "Price:"
+              - generic [ref=e721]: 0.000 QR
+            - generic [ref=e722]: "On hand: 0.000 GM"
+      - article [ref=e723]:
+        - generic [ref=e724] [cursor=pointer]:
+          - img "Product" [ref=e726]
+          - generic [ref=e727]:
+            - generic [ref=e728]:
+              - strong [ref=e730]: Ahmed fenugreek leaves
+              - radiogroup "Priority" [ref=e732]:
+                - radio "Favorite" [ref=e733]: 
+            - generic [ref=e734]:
+              - text: "Price:"
+              - generic [ref=e736]: 0.000 QR
+            - generic [ref=e737]: "On hand: 80.000 GM"
+      - article [ref=e738]:
+        - generic [ref=e739] [cursor=pointer]:
+          - img "Product" [ref=e741]
+          - generic [ref=e742]:
+            - generic [ref=e743]:
+              - strong [ref=e745]: Ajwa Dry chilli -100 gm
+              - radiogroup "Priority" [ref=e747]:
+                - radio "Favorite" [ref=e748]: 
+            - text: "[All16093]"
+            - generic [ref=e749]:
+              - text: "Price:"
+              - generic [ref=e751]: 3.500 QR
+            - generic [ref=e752]: "On hand: 4.500 Pcs"
+      - article [ref=e753]:
+        - generic [ref=e754] [cursor=pointer]:
+          - img "Product" [ref=e756]
+          - generic [ref=e757]:
+            - generic [ref=e758]:
+              - strong [ref=e760]: Ajwa Jaggery Powder
+              - radiogroup "Priority" [ref=e762]:
+                - radio "Favorite" [ref=e763]: 
+            - text: "[All11060]"
+            - generic [ref=e764]:
+              - text: "Price:"
+              - generic [ref=e766]: 5.750 QR
+            - generic [ref=e767]: "On hand: 0.000 Pcs"
+      - article [ref=e768]:
+        - generic [ref=e769] [cursor=pointer]:
+          - img "Product" [ref=e771]
+          - generic [ref=e772]:
+            - generic [ref=e773]:
+              - strong [ref=e775]: Ajwain 50g, بذور الكمون الملكي
+              - radiogroup "Priority" [ref=e777]:
+                - radio "Favorite" [ref=e778]: 
+            - text: "[All16672]"
+            - generic [ref=e779]:
+              - text: "Price:"
+              - generic [ref=e781]: 32.000 QR
+            - generic [ref=e782]: "On hand: 0.000 Pcs"
+      - article [ref=e783]:
+        - generic [ref=e784] [cursor=pointer]:
+          - img "Product" [ref=e786]
+          - generic [ref=e787]:
+            - generic [ref=e788]:
+              - strong [ref=e790]: Ajwain Seed Essential Oil 10ml, زيت الكراوية الطيار
+              - radiogroup "Priority" [ref=e792]:
+                - radio "Favorite" [ref=e793]: 
+            - text: "[All16533]"
+            - generic [ref=e794]:
+              - text: "Price:"
+              - generic [ref=e796]: 37.000 QR
+            - generic [ref=e797]: "On hand: 8.000 Pcs"
+      - article [ref=e798]:
+        - generic [ref=e799] [cursor=pointer]:
+          - img "Product" [ref=e801]
+          - generic [ref=e802]:
+            - generic [ref=e803]:
+              - strong [ref=e805]: Ajwain leaf Essential Oil 10ml, زيت ورق نبات الكمون الملكي الطيار
+              - radiogroup "Priority" [ref=e807]:
+                - radio "Favorite" [ref=e808]: 
+            - text: "[All16419]"
+            - generic [ref=e809]:
+              - text: "Price:"
+              - generic [ref=e811]: 37.000 QR
+            - generic [ref=e812]: "On hand: 0.000 Pcs"
+      - article [ref=e813]:
+        - generic [ref=e814] [cursor=pointer]:
+          - img "Product" [ref=e816]
+          - generic [ref=e817]:
+            - generic [ref=e818]:
+              - strong [ref=e820]: Al Falah Saffron
+              - radiogroup "Priority" [ref=e822]:
+                - radio "Favorite" [ref=e823]: 
+            - generic [ref=e824]:
+              - text: "Price:"
+              - generic [ref=e826]: 0.000 QR
+            - generic [ref=e827]: "On hand: 0.000 GM"
+      - article [ref=e828]:
+        - generic [ref=e829] [cursor=pointer]:
+          - img "Product" [ref=e831]
+          - generic [ref=e832]:
+            - generic [ref=e833]:
+              - strong [ref=e835]: Al Noor Tahina
+              - radiogroup "Priority" [ref=e837]:
+                - radio "Favorite" [ref=e838]: 
+            - strong [ref=e840]: 2 Variants
+            - generic [ref=e841]:
+              - text: "Price:"
+              - generic [ref=e843]: 1.000 QR
+            - generic [ref=e844]: "On hand: 4.000 Pcs"
+      - article [ref=e845]:
+        - generic [ref=e846] [cursor=pointer]:
+          - img "Product" [ref=e848]
+          - generic [ref=e849]:
+            - generic [ref=e850]:
+              - strong [ref=e852]: Al SIHA Natural honey
+              - radiogroup "Priority" [ref=e854]:
+                - radio "Favorite" [ref=e855]: 
+            - generic [ref=e856]:
+              - text: "Price:"
+              - generic [ref=e858]: 0.000 QR
+            - generic [ref=e859]: "On hand: 3,000.000 GM"
+      - article [ref=e860]:
+        - generic [ref=e861] [cursor=pointer]:
+          - img "Product" [ref=e863]
+          - generic [ref=e864]:
+            - generic [ref=e865]:
+              - strong [ref=e867]: Al SIHA Natural honey 3 kg
+              - radiogroup "Priority" [ref=e869]:
+                - radio "Favorite" [ref=e870]: 
+            - text: "[All10707]"
+            - generic [ref=e871]:
+              - text: "Price:"
+              - generic [ref=e873]: 0.000 QR
+            - generic [ref=e874]: "On hand: -3.000 Pcs"
+      - article [ref=e875]:
+        - generic [ref=e876] [cursor=pointer]:
+          - img "Product" [ref=e878]
+          - generic [ref=e879]:
+            - generic [ref=e880]:
+              - strong [ref=e882]: Al Shafi honey
+              - radiogroup "Priority" [ref=e884]:
+                - radio "Favorite" [ref=e885]: 
+            - text: "[Sto17540]"
+            - generic [ref=e886]:
+              - text: "Price:"
+              - generic [ref=e888]: 0.000 QR
+            - generic [ref=e889]: "On hand: 12,000.000 GM"
+      - article [ref=e890]:
+        - generic [ref=e891] [cursor=pointer]:
+          - img "Product" [ref=e893]
+          - generic [ref=e894]:
+            - generic [ref=e895]:
+              - strong [ref=e897]: Al Waha Natural Sidr Honey ,الواحة عسل سدر طبيعي
+              - radiogroup "Priority" [ref=e899]:
+                - radio "Favorite" [ref=e900]: 
+            - text: "[GRO10090]"
+            - generic [ref=e901]:
+              - text: "Price:"
+              - generic [ref=e903]: 400.000 QR
+            - generic [ref=e904]: "On hand: 6.000 Pcs"
+      - article [ref=e905]:
+        - generic [ref=e906] [cursor=pointer]:
+          - img "Product" [ref=e908]
+          - generic [ref=e909]:
+            - generic [ref=e910]:
+              - strong [ref=e912]: Al anasari zather
+              - radiogroup "Priority" [ref=e914]:
+                - radio "Favorite" [ref=e915]: 
+            - generic [ref=e916]:
+              - text: "Price:"
+              - generic [ref=e918]: 0.000 QR
+            - generic [ref=e919]: "On hand: 2,500.000 GM"
+      - article [ref=e920]:
+        - generic [ref=e921] [cursor=pointer]:
+          - img "Product" [ref=e923]
+          - generic [ref=e924]:
+            - generic [ref=e925]:
+              - strong [ref=e927]: Al kanater tahini
+              - radiogroup "Priority" [ref=e929]:
+                - radio "Favorite" [ref=e930]: 
+            - generic [ref=e931]:
+              - text: "Price:"
+              - generic [ref=e933]: 13.000 QR
+            - generic [ref=e934]: "On hand: 4,800.000 GM"
+      - article [ref=e935]:
+        - generic [ref=e936] [cursor=pointer]:
+          - img "Product" [ref=e938]
+          - generic [ref=e939]:
+            - generic [ref=e940]:
+              - strong [ref=e942]: Al-Ansari Red Lentil - 1kg
+              - radiogroup "Priority" [ref=e944]:
+                - radio "Favorite" [ref=e945]: 
+            - text: "[All11104]"
+            - generic [ref=e946]:
+              - text: "Price:"
+              - generic [ref=e948]: 0.000 QR
+            - generic [ref=e949]: "On hand: 0.000 Pcs"
+      - article [ref=e950]:
+        - generic [ref=e951] [cursor=pointer]:
+          - img "Product" [ref=e953]
+          - generic [ref=e954]:
+            - generic [ref=e955]:
+              - strong [ref=e957]: Alalali Yellowfin Tuna
+              - radiogroup "Priority" [ref=e959]:
+                - radio "Favorite" [ref=e960]: 
+            - generic [ref=e961]:
+              - text: "Price:"
+              - generic [ref=e963]: 0.000 QR
+            - generic [ref=e964]: "On hand: 340.000 GM"
+      - article [ref=e965]:
+        - generic [ref=e966] [cursor=pointer]:
+          - img "Product" [ref=e968]
+          - generic [ref=e969]:
+            - generic [ref=e970]:
+              - strong [ref=e972]: Alamo Vine Essential Oil 10ml, زيت ورق الألموفاين الطيار
+              - radiogroup "Priority" [ref=e974]:
+                - radio "Favorite" [ref=e975]: 
+            - text: "[All16489]"
+            - generic [ref=e976]:
+              - text: "Price:"
+              - generic [ref=e978]: 79.000 QR
+            - generic [ref=e979]: "On hand: 3.000 Pcs"
+      - article [ref=e980]:
+        - generic [ref=e981] [cursor=pointer]:
+          - img "Product" [ref=e983]
+          - generic [ref=e984]:
+            - generic [ref=e985]:
+              - strong [ref=e987]: Albizia Plant ,نبات البيزيا
+              - radiogroup "Priority" [ref=e989]:
+                - radio "Favorite" [ref=e990]: 
+            - text: "[Out10031]"
+            - generic [ref=e991]:
+              - text: "Price:"
+              - generic [ref=e993]: 30.000 QR
+            - generic [ref=e994]: "On hand: 5.000 Pcs"
+      - article [ref=e995]:
+        - generic [ref=e996] [cursor=pointer]:
+          - img "Product" [ref=e998]
+          - generic [ref=e999]:
+            - generic [ref=e1000]:
+              - strong [ref=e1002]: Alfabetic Pasta
+              - radiogroup "Priority" [ref=e1004]:
+                - radio "Favorite" [ref=e1005]: 
+            - text: "[All12211]"
+            - generic [ref=e1006]:
+              - text: "Price:"
+              - generic [ref=e1008]: 7.000 QR
+            - generic [ref=e1009]: "On hand: 0.000 Pcs"
+      - article [ref=e1010]:
+        - generic [ref=e1011] [cursor=pointer]:
+          - img "Product" [ref=e1013]
+          - generic [ref=e1014]:
+            - generic [ref=e1015]:
+              - strong [ref=e1017]: Alfredo Pasta with grilled chicken
+              - radiogroup "Priority" [ref=e1019]:
+                - radio "Favorite" [ref=e1020]: 
+            - text: "[All11302]"
+            - generic [ref=e1021]:
+              - text: "Price:"
+              - generic [ref=e1023]: 25.000 QR
+      - article [ref=e1024]:
+        - generic [ref=e1025] [cursor=pointer]:
+          - img "Product" [ref=e1027]
+          - generic [ref=e1028]:
+            - generic [ref=e1029]:
+              - strong [ref=e1031]: Aljawhara Olive Pomace Oil
+              - radiogroup "Priority" [ref=e1033]:
+                - radio "Favorite" [ref=e1034]: 
+            - strong [ref=e1036]: 2 Variants
+            - generic [ref=e1037]:
+              - text: "Price:"
+              - generic [ref=e1039]: 0.000 QR
+            - generic [ref=e1040]: "On hand: -1.000 Pcs"
+      - article [ref=e1041]:
+        - generic [ref=e1042] [cursor=pointer]:
+          - img "Product" [ref=e1044]
+          - generic [ref=e1045]:
+            - generic [ref=e1046]:
+              - strong [ref=e1048]: All purpose Flour
+              - radiogroup "Priority" [ref=e1050]:
+                - radio "Favorite" [ref=e1051]: 
+            - generic [ref=e1052]:
+              - text: "Price:"
+              - generic [ref=e1054]: 0.000 QR
+            - generic [ref=e1055]: "On hand: 9,760.000 GM"
+      - article [ref=e1056]:
+        - generic [ref=e1057] [cursor=pointer]:
+          - img "Product" [ref=e1059]
+          - generic [ref=e1060]:
+            - generic [ref=e1061]:
+              - strong [ref=e1063]: All-Purpose Insect Bite Remedy for Kids and Toddlers 100g, علاج لدغات الحشرات متعدد الأغراض للأطفال والصغار
+              - radiogroup "Priority" [ref=e1065]:
+                - radio "Favorite" [ref=e1066]: 
+            - text: "[All17394]"
+            - generic [ref=e1067]:
+              - text: "Price:"
+              - generic [ref=e1069]: 131.000 QR
+            - generic [ref=e1070]: "On hand: 0.000 Pcs"
+      - article [ref=e1071]:
+        - generic [ref=e1072] [cursor=pointer]:
+          - img "Product" [ref=e1074]
+          - generic [ref=e1075]:
+            - generic [ref=e1076]:
+              - strong [ref=e1078]: Almond Butter ,زبدة اللوز
+              - radiogroup "Priority" [ref=e1080]:
+                - radio "Favorite" [ref=e1081]: 
+            - strong [ref=e1083]: 2 Variants
+            - generic [ref=e1084]:
+              - text: "Price:"
+              - generic [ref=e1086]: 38.000 QR
+            - generic [ref=e1087]: "On hand: -58.000 Pcs"
+      - article [ref=e1088]:
+        - generic [ref=e1089] [cursor=pointer]:
+          - img "Product" [ref=e1091]
+          - generic [ref=e1092]:
+            - generic [ref=e1093]:
+              - strong [ref=e1095]: Almond Cashew Butter ,زبدة اللوزوالكاجو
+              - radiogroup "Priority" [ref=e1097]:
+                - radio "Favorite" [ref=e1098]: 
+            - strong [ref=e1100]: 2 Variants
+            - generic [ref=e1101]:
+              - text: "Price:"
+              - generic [ref=e1103]: 14.000 QR
+            - generic [ref=e1104]: "On hand: 28.000 Pcs"
+      - article [ref=e1105]:
+        - generic [ref=e1106] [cursor=pointer]:
+          - img "Product" [ref=e1108]
+          - generic [ref=e1109]:
+            - generic [ref=e1110]:
+              - strong [ref=e1112]: Almond Coconut Cake,كعكة جوز الهند باللوز
+              - radiogroup "Priority" [ref=e1114]:
+                - radio "Favorite" [ref=e1115]: 
+            - text: "[All11416]"
+            - generic [ref=e1116]:
+              - text: "Price:"
+              - generic [ref=e1118]: 35.000 QR
+      - article [ref=e1119]:
+        - generic [ref=e1120] [cursor=pointer]:
+          - img "Product" [ref=e1122]
+          - generic [ref=e1123]:
+            - generic [ref=e1124]:
+              - strong [ref=e1126]: Almond Milk ,حليب اللوز
+              - radiogroup "Priority" [ref=e1128]:
+                - radio "Favorite" [ref=e1129]: 
+            - text: "[All16910]"
+            - generic [ref=e1130]:
+              - text: "Price:"
+              - generic [ref=e1132]: 20.000 QR
+            - generic [ref=e1133]: "On hand: 55.000 Pcs"
+      - article [ref=e1134]:
+        - generic [ref=e1135] [cursor=pointer]:
+          - img "Product" [ref=e1137]
+          - generic [ref=e1138]:
+            - generic [ref=e1139]:
+              - strong [ref=e1141]: Almond Pistachio Butter
+              - radiogroup "Priority" [ref=e1143]:
+                - radio "Favorite" [ref=e1144]: 
+            - strong [ref=e1146]: 2 Variants
+            - generic [ref=e1147]:
+              - text: "Price:"
+              - generic [ref=e1149]: 55.000 QR
+            - generic [ref=e1150]: "On hand: 0.000 Pcs"
+      - article [ref=e1151]:
+        - generic [ref=e1152] [cursor=pointer]:
+          - img "Product" [ref=e1154]
+          - generic [ref=e1155]:
+            - generic [ref=e1156]:
+              - strong [ref=e1158]: Almond for receipe
+              - radiogroup "Priority" [ref=e1160]:
+                - radio "Favorite" [ref=e1161]: 
+            - text: "[All00145]"
+            - generic [ref=e1162]:
+              - text: "Price:"
+              - generic [ref=e1164]: 0.000 QR
+            - generic [ref=e1165]: "On hand: -1.000 kg"
+      - article [ref=e1166]:
+        - generic [ref=e1167] [cursor=pointer]:
+          - img "Product" [ref=e1169]
+          - generic [ref=e1170]:
+            - generic [ref=e1171]:
+              - strong [ref=e1173]: Aloe Vera Gel ,جيل الصبار
+              - radiogroup "Priority" [ref=e1175]:
+                - radio "Favorite" [ref=e1176]: 
+            - text: "[TFM1304]"
+            - generic [ref=e1177]:
+              - text: "Price:"
+              - generic [ref=e1179]: 59.000 QR
+            - generic [ref=e1180]: "On hand: 24.000 Pcs"
+      - article [ref=e1181]:
+        - generic [ref=e1182] [cursor=pointer]:
+          - img "Product" [ref=e1184]
+          - generic [ref=e1185]:
+            - generic [ref=e1186]:
+              - strong [ref=e1188]: Aloe Vera Leaf ,نبات الصبار المحلي متوسط
+              - radiogroup "Priority" [ref=e1190]:
+                - radio "Favorite" [ref=e1191]: 
+            - strong [ref=e1193]: 2 Variants
+            - generic [ref=e1194]:
+              - text: "Price:"
+              - generic [ref=e1196]: 15.000 QR
+            - generic [ref=e1197]: "On hand: 0.000 Pcs"
+      - article [ref=e1198]:
+        - generic [ref=e1199] [cursor=pointer]:
+          - img "Product" [ref=e1201]
+          - generic [ref=e1202]:
+            - generic [ref=e1203]:
+              - strong [ref=e1205]: Aloe Vera Plant ,نبات الصبار
+              - radiogroup "Priority" [ref=e1207]:
+                - radio "Favorite" [ref=e1208]: 
+            - text: "[Out10067]"
+            - generic [ref=e1209]:
+              - text: "Price:"
+              - generic [ref=e1211]: 30.000 QR
+            - generic [ref=e1212]: "On hand: 26.000 Pcs"
+      - article [ref=e1213]:
+        - generic [ref=e1214] [cursor=pointer]:
+          - img "Product" [ref=e1216]
+          - generic [ref=e1217]:
+            - generic [ref=e1218]:
+              - strong [ref=e1220]: Aloevera Infused Oil 50ml, خلاصة زيت الصبار
+              - radiogroup "Priority" [ref=e1222]:
+                - radio "Favorite" [ref=e1223]: 
+            - text: "[All16599]"
+            - generic [ref=e1224]:
+              - text: "Price:"
+              - generic [ref=e1226]: 56.000 QR
+            - generic [ref=e1227]: "On hand: 6.000 Pcs"
+      - article [ref=e1228]:
+        - generic [ref=e1229] [cursor=pointer]:
+          - img "Product" [ref=e1231]
+          - generic [ref=e1232]:
+            - generic [ref=e1233]:
+              - strong [ref=e1235]: Alphabetic Pasta
+              - radiogroup "Priority" [ref=e1237]:
+                - radio "Favorite" [ref=e1238]: 
+            - text: "[All12212]"
+            - generic [ref=e1239]:
+              - text: "Price:"
+              - generic [ref=e1241]: 7.000 QR
+            - generic [ref=e1242]: "On hand: 0.000 Pcs"
+      - article [ref=e1243]:
+        - generic [ref=e1244] [cursor=pointer]:
+          - img "Product" [ref=e1246]
+          - generic [ref=e1247]:
+            - generic [ref=e1248]:
+              - strong [ref=e1250]: Alphonso mango pulp
+              - radiogroup "Priority" [ref=e1252]:
+                - radio "Favorite" [ref=e1253]: 
+            - text: "[All16213]"
+            - generic [ref=e1254]:
+              - text: "Price:"
+              - generic [ref=e1256]: 7.000 QR
+            - generic [ref=e1257]: "On hand: -1.000 Pcs"
+      - article [ref=e1258]:
+        - generic [ref=e1259] [cursor=pointer]:
+          - img "Product" [ref=e1261]
+          - generic [ref=e1262]:
+            - generic [ref=e1263]:
+              - strong [ref=e1265]: Alpro Almond Milk
+              - radiogroup "Priority" [ref=e1267]:
+                - radio "Favorite" [ref=e1268]: 
+            - text: "[Sto17490]"
+            - generic [ref=e1269]:
+              - text: "Price:"
+              - generic [ref=e1271]: 0.000 QR
+            - generic [ref=e1272]: "On hand: 3,000.000 ml"
+      - article [ref=e1273]:
+        - generic [ref=e1274] [cursor=pointer]:
+          - img "Product" [ref=e1276]
+          - generic [ref=e1277]:
+            - generic [ref=e1278]:
+              - strong [ref=e1280]: Alpro Oat Milk
+              - radiogroup "Priority" [ref=e1282]:
+                - radio "Favorite" [ref=e1283]: 
+            - generic [ref=e1284]:
+              - text: "Price:"
+              - generic [ref=e1286]: 0.000 QR
+            - generic [ref=e1287]: "On hand: 0.000 ml"
+      - article [ref=e1288]:
+        - generic [ref=e1289] [cursor=pointer]:
+          - img "Product" [ref=e1291]
+          - generic [ref=e1292]:
+            - generic [ref=e1293]:
+              - strong [ref=e1295]: Alpro coconut milk yogurt
+              - radiogroup "Priority" [ref=e1297]:
+                - radio "Favorite" [ref=e1298]: 
+            - generic [ref=e1299]:
+              - text: "Price:"
+              - generic [ref=e1301]: 0.000 QR
+            - generic [ref=e1302]: "On hand: 0.000 ml"
+      - article [ref=e1303]:
+        - generic [ref=e1304] [cursor=pointer]:
+          - img "Product" [ref=e1306]
+          - generic [ref=e1307]:
+            - generic [ref=e1308]:
+              - strong [ref=e1310]: Alpro soya milk
+              - radiogroup "Priority" [ref=e1312]:
+                - radio "Favorite" [ref=e1313]: 
+            - text: "[All16017]"
+            - generic [ref=e1314]:
+              - text: "Price:"
+              - generic [ref=e1316]: 0.000 QR
+            - generic [ref=e1317]: "On hand: 1,000.000 ml"
+  - generic:
+    - generic:
+      - paragraph: Press esc to exit full screen
+```
